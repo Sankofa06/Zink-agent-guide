@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Networking events | Zink marketing agent</title>
+<meta name="claude:search" content="Networking events: one page of a guide to a marketing agent for a small engineering firm, with a tappable sample, who does what, limits and what counts as working. White and black with safety yellow.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav aria-label="Pages"><a href="index.html">Overview</a><a href="ads.html">Google Ads</a><a href="website.html">Website</a><a href="profile.html">Business Profile</a><a href="events.html" aria-current=page>Events</a><a href="leads.html">Leads</a></nav>
+<header class="slab hero"><div><h1>Find the rooms worth being in</h1><p>Seattle hardware events go on your Google Calendar. You rate the ones you attend, and your ratings shape the next picks.</p><p class="s">Weekly. Planned. Weeks 5–10 of the <a href="index.html#roadmap">roadmap</a>.</p></div><div class="ph"><span class="tag">Real events, sample ratings</span><div id="t"></div><p id="out" role="status" style="margin:10px 0 0"></p></div></header>
+<section><h2>How it works</h2><div class="r"><div><h3>You get</h3><p>Events on a Google Calendar, each with a reason it fits.</p></div><div><h3>You do</h3><p>Go to the good ones and rate them.</p></div><div><h3>I do</h3><p>Build the search and tune it using your ratings.</p></div></div></section>
+<section class="slab two"><div><h2>What to know</h2><ul><li>This part isn't built yet. The events shown here were found by hand and checked on December 23, 2026.</li><li>The first picks lean on hardware happy hours, because those have worked for you.</li><li><a href="https://luma.com/hardwareweek/map">Seattle Hardware Week</a> is May 16–22, 2027. It's worth holding those dates.</li></ul></div><div><h2>How we'll know it works</h2><p>You have attended and rated two suggested events.</p><h3>What I need from you</h3><p>The Google Calendar you want to use, how far you'll travel, and which evenings work.</p></div></section>
+<section class="y pn"><a href="profile.html">Back: Google Business Profile</a><a href="leads.html">Next: Lead search</a></section>
+<script>{
+const T=[['Seattle Hardware Happy Hour','Thu, Jan 7, 7–9 PM. Fremont Brewing, free.','https://www.geekwire.com/calendar-event/seattle-hardware-happy-hour-3h-january-2027/','casual hardware meetups'],['Advanced Manufacturing & Controls Forum','Wed, Jan 13, 9:30 AM–12:30 PM. Mukilteo.','https://luma.com/t9f1ytbu','manufacturing forums']],$=i=>document.getElementById(i);
+$('t').innerHTML=T.map((x,i)=>`<div class="it"><h3><a href="${x[2]}">${x[0].replace('&','&amp;')}</a></h3><p>${x[1]}</p><div class="bt b2"><button data-i="${i}" data-v="1" aria-pressed="false">Worth it</button><button data-i="${i}" data-v="0" aria-pressed="false">Not for me</button></div></div>`).join('');
+$('out').textContent='Pretend you went. How were they?';
+$('t').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll(`[data-i="${b.dataset.i}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));const k=T[b.dataset.i][3];$('out').innerHTML=b.dataset.v==='1'?`<b>Noted.</b> You'd see more ${k}.`:`<b>Noted.</b> You'd see fewer ${k}.`};
+}</script>
+</body></html>

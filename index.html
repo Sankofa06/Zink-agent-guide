@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zink marketing agent guide</title>
+<meta name="claude:search" content="A one-page guide to a marketing agent for a small engineering firm. A tappable demo shows how approving, changing or rejecting a draft from a phone works, followed by what arrives each week, where it runs, its limits and how to start. White and black with safety yellow. Links to a page for each of five jobs.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav aria-label="Pages"><a href="index.html" aria-current=page>Overview</a><a href="ads.html">Google Ads</a><a href="website.html">Website</a><a href="profile.html">Business Profile</a><a href="events.html">Events</a><a href="leads.html">Leads</a></nav>
+<style>#copy{min-height:148px}#out{min-height:104px;margin:14px 0 6px}#out p{margin:0 0 4px}#again{border:0;text-decoration:underline;padding:0}</style>
+<header class="slab hero">
+<div><h1>Approve your marketing from your phone</h1>
+<p>An assistant prepares your weekly marketing work. You look at each piece in the GitHub app and choose what happens to it.</p>
+<p><b>Nothing goes public until you say yes.</b> Try the sample draft.</p></div>
+<div class="ph">
+<span class="tag" id="tag">Waiting for you</span>
+<h3>FAQ: what does a fixed-fee project look like?</h3>
+<div class="copy"><p id="copy"></p></div>
+<div class="bt"><button data-a="approved">Approved</button><button data-a="changes">Changes</button><button data-a="rejected">Rejected</button></div>
+<div id="out" role="status"></div>
+<button id="again" hidden>Start over</button>
+</div>
+</header>
+
+<style>
+.w{list-style:none;margin:20px 0 0;padding:0}.w li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) 128px;gap:6px 24px;padding:16px 0;border-top:1px solid var(--ink)}
+.w p{margin:0}.w a{display:inline-block;padding:6px 0}.w span{font-size:15px}.w .on::before,.w .off::before{content:"";display:inline-block;width:12px;height:12px;border:2px solid var(--ink);margin-right:8px;vertical-align:-1px}.w .on::before{background:var(--ink)}
+@media(max-width:680px){.w li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section>
+<h2>The five things you asked for</h2>
+<p>Each has its own page with a sample to try. Three have a first version ready to set up; two still need to be built.</p>
+<ul class="w">
+<li><h3><a href="ads.html">Google Ads report</a></h3><p>What you spent, which searches brought leads, and which to block. Weekly.</p><span class="on">First version</span></li>
+<li><h3><a href="website.html">Website updates</a></h3><p>One project write-up or FAQ at a time. Weekly.</p><span class="on">First version</span></li>
+<li><h3><a href="profile.html">Google Business Profile</a></h3><p>A short post or profile update. Every 2–3 weeks.</p><span class="on">First version</span></li>
+<li><h3><a href="events.html">Networking events</a></h3><p>Hardware events on your calendar, tuned by your ratings. Weekly.</p><span class="off">Planned</span></li>
+<li><h3><a href="leads.html">Lead search</a></h3><p>Public requests for the kind of work you do. Weekly.</p><span class="off">Planned, as a trial</span></li>
+</ul>
+</section>
+
+<style>
+.g{margin:22px 0 14px}.g div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 20px;padding:12px 0;border-top:1px solid var(--soft)}
+.g i{display:block;height:30px;background:var(--ink);border:2px solid var(--ink);align-self:center}.g .n{background:#ffe600}.g span{grid-column:2;font-size:15px}
+@media(max-width:680px){.g div{grid-template-columns:minmax(0,1fr)}.g span{grid-column:1}}
+</style>
+<section class="slab" id="roadmap"><h2>Roadmap: about 14 weeks, one proven step at a time</h2>
+<p>Week 1 starts once we agree on the price and I have what I need from you. If a step doesn't pass, we fix it or stop there.</p>
+<div class="g">
+<div><b>Ads report<br>Weeks 1–4</b><i class="n" style="margin-left:0;width:28.6%"></i><span>Passes when four weekly reports match your Google Ads account.</span></div>
+<div><b>Website and profile drafts<br>Weeks 5–8</b><i style="margin-left:28.6%;width:28.6%"></i><span>Passes when four website updates and two profile posts are live with only light edits.</span></div>
+<div><b>Networking events<br>Weeks 5–10</b><i style="margin-left:28.6%;width:42.8%"></i><span>Passes when you've attended and rated two suggested events.</span></div>
+<div><b>Lead search trial<br>Weeks 11–14</b><i style="margin-left:71.4%;width:28.6%"></i><span>Passes when at least one lead in five is a good fit. If not, we change it or drop it.</span></div>
+</div>
+<p>After that, I'll work on removing the manual steps, such as loading your ads data.</p></section>
+
+<section>
+<h2>The AI runs on your own computer</h2>
+<p>That means no AI subscription, and your prompts don't go to an AI company. It also means your computer has to be on for new drafts.</p>
+<div class="r">
+<div><h3>Your computer</h3><p>Runs the AI that writes and rewrites drafts. You can also chat with it directly.</p></div>
+<div><h3>A private GitHub project</h3><p>Stores drafts, comments and ad reports. Only people we've invited can see it.</p></div>
+<div><h3>Me</h3><p>I post what you approve, load the ads data and fix things when they break.</p></div>
+</div>
+</section>
+
+<section class="two slab">
+<div><h2>What to watch for</h2>
+<ul>
+<li>AI drafts can contain mistakes. Check every fact before you approve.</li>
+<li>Don't put client-confidential work in a draft or comment.</li>
+<li>It won't contact anyone or change your ad budget.</li>
+<li>Small website edits alone won't lift your Google ranking. Useful new content has a better chance.</li>
+</ul></div>
+<div><h2>What I need to start</h2>
+<ol>
+<li>A free GitHub account, and the GitHub app on your phone.</li>
+<li>The model and memory size of a computer that can stay on.</li>
+<li>Your search terms report from Google Ads, last 90 days, as a .csv file.</li>
+<li>Invites to Google Ads, your Google Business Profile and Squarespace. Please don't send passwords.</li>
+</ol></div>
+</section>
+<section class="y">
+<h2>Next step: text me your GitHub username and computer model</h2>
+<p>Send the ads report privately too. This page is public, so nothing about your ads, prices or clients is on it.</p>
+</section>
+<script>{
+const $=i=>document.getElementById(i),B=[...document.querySelectorAll('[data-a]')];
+const first='Most of our projects are fixed-fee and split into phases. Before work starts, you get a written scope, so you know what is included. If the work is open-ended, we can bill hourly instead.',
+short='Most projects are fixed-fee and split into phases, with a written scope before work starts. Open-ended work can be hourly.';
+const R={approved:['Approved','<p><b>The final copy is saved and I get a notice.</b></p><p>I post it to your site, then close the item.</p>'],
+changes:['Rewritten, waiting for you','<p><b>You commented “make it shorter.”</b></p><p>The AI on your computer rewrote the draft above. In real use this takes a while, and your computer must be on. Now approve or reject it.</p>'],
+rejected:['Rejected','<p><b>The item closes.</b></p><p>Nothing is posted.</p>']};
+function reset(){$('copy').textContent=first;$('tag').textContent='Waiting for you';$('out').innerHTML='<p class="s">Tap a choice to see what happens.</p>';B.forEach(b=>b.disabled=false);$('again').hidden=true}
+B.forEach(b=>b.onclick=()=>{const a=b.dataset.a;$('tag').textContent=R[a][0];$('out').innerHTML=R[a][1];if(a==='changes'){$('copy').textContent=short;b.disabled=true}else B.forEach(x=>x.disabled=true);$('again').hidden=false});
+$('again').onclick=()=>{reset();B[0].focus()};reset();
+}</script>
+</body></html>

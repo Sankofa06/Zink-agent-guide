@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website updates | Zink marketing agent</title>
+<meta name="claude:search" content="Website updates: one page of a guide to a marketing agent for a small engineering firm, with a tappable sample, who does what, limits and what counts as working. White and black with safety yellow.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav aria-label="Pages"><a href="index.html">Overview</a><a href="ads.html">Google Ads</a><a href="website.html" aria-current=page>Website</a><a href="profile.html">Business Profile</a><a href="events.html">Events</a><a href="leads.html">Leads</a></nav>
+<header class="slab hero"><div><h1>Add one useful thing to your site each week</h1><p>The assistant drafts a project write-up or FAQ. You approve it, and I add it to Squarespace.</p><p class="s">Weekly. First version. Weeks 5–8 of the <a href="index.html#roadmap">roadmap</a>.</p></div><div class="ph"><span class="tag" id="tag">Sample draft</span><h3>FAQ: what does a fixed-fee project look like?</h3><div class="copy" id="copy"></div>
+<div class="bt"><button data-a="approved">Approved</button><button data-a="changes">Changes</button><button data-a="rejected">Rejected</button></div><div id="out" role="status" style="min-height:84px;margin-top:14px"></div><button id="again" hidden>Start over</button></div></header>
+<section><h2>How it works</h2><div class="r"><div><h3>You get</h3><p>One draft a week, written only from facts you have confirmed.</p></div><div><h3>You do</h3><p>Check it, then approve it, ask for changes or reject it.</p></div><div><h3>I do</h3><p>Paste the approved version into Squarespace.</p></div></div></section>
+<section class="slab two"><div><h2>What to know</h2><ul><li>Squarespace's API <a href="https://whatsquare.space/blog/squarespace-api-integration">can't edit pages or blog posts</a>, so this step can't be fully automatic.</li><li>Small tweaks alone are unlikely to raise your ranking. New answers and project stories give people a reason to visit and call.</li><li>AI can get details wrong. Check facts, and make sure clients are happy to be named.</li></ul></div><div><h2>How we'll know it works</h2><p>Four approved updates are live, with only light edits from you.</p><h3>What I need from you</h3><p>A contributor invite to Squarespace, and corrections to the fact sheet I send you.</p></div></section>
+<section class="y pn"><a href="ads.html">Back: Google Ads report</a><a href="profile.html">Next: Google Business Profile</a></section>
+<script>{
+const $=i=>document.getElementById(i),B=[...document.querySelectorAll('[data-a]')],first='<p>Most of our projects are fixed-fee and split into phases. Before work starts, you get a written scope, so you know what is included. If the work is open-ended, we can bill hourly instead.</p>',second='<p>Most projects are fixed-fee and split into phases, with a written scope before work starts. Open-ended work can be hourly.</p>',note='make it shorter';
+const R={approved:['Approved','<b>The final copy is saved and I get a notice.</b> I post it, then close the item.'],changes:['Rewritten',`<b>You commented “${note}”</b> The AI rewrote the draft above. Now approve or reject it.`],rejected:['Rejected','<b>The item closes.</b> Nothing is posted.']};
+function reset(){$('copy').innerHTML=first;$('tag').textContent='Sample draft';$('out').textContent='Tap a choice to see what happens.';B.forEach(b=>b.disabled=false);$('again').hidden=true}
+B.forEach(b=>b.onclick=()=>{const a=b.dataset.a;$('tag').textContent=R[a][0];$('out').innerHTML=R[a][1];if(a==='changes'){$('copy').innerHTML=second;b.disabled=true}else B.forEach(x=>x.disabled=true);$('again').hidden=false});
+$('again').onclick=()=>{reset();B[0].focus()};reset();
+}</script>
+</body></html>

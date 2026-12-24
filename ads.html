@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Ads report | Zink marketing agent</title>
+<meta name="claude:search" content="Google Ads report: one page of a guide to a marketing agent for a small engineering firm, with a tappable sample, who does what, limits and what counts as working. White and black with safety yellow.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav aria-label="Pages"><a href="index.html">Overview</a><a href="ads.html" aria-current=page>Google Ads</a><a href="website.html">Website</a><a href="profile.html">Business Profile</a><a href="events.html">Events</a><a href="leads.html">Leads</a></nav>
+<header class="slab hero"><div><h1>See which ads bring you clients</h1><p>Every week you get a short report: what you spent, which searches brought leads, and which ones to stop paying for.</p><p class="s">Weekly. First version. Weeks 1–4 of the <a href="index.html#roadmap">roadmap</a>.</p></div><div class="ph"><span class="tag">Made-up numbers</span><h3>$207 of $538 went to searches unlikely to bring clients</h3><p class="s">5 leads at $107.50 each. Untick any search you want to keep.</p><div id="t"></div><p id="out" role="status" style="margin:14px 0"></p><button id="ok" style="width:100%" data-a="approved">Approved</button></div></header>
+<section><h2>How it works</h2><div class="r"><div><h3>You get</h3><p>Spend, leads, cost per lead, and a breakdown by search.</p></div><div><h3>You do</h3><p>Untick anything worth keeping, then approve.</p></div><div><h3>I do</h3><p>Load the export each week and make the changes you approve.</p></div></div></section>
+<section class="slab two"><div><h2>What to know</h2><ul><li>Lead counts are only right if calls and form submissions are tracked, so I check that first.</li><li>With only a few leads a week, one lead can swing the numbers. We judge trends by the month.</li><li>Your budget never changes unless you approve it.</li><li>The report uses plain math, not AI, so it runs even when your computer is off.</li></ul></div><div><h2>How we'll know it works</h2><p>Four weekly reports match your Google Ads account.</p><h3>What I need from you</h3><p>Read-only access to Google Ads, and your search terms report for the last 90 days as a .csv file.</p></div></section>
+<section class="y pn"><a href="index.html">Back: Overview</a><a href="website.html">Next: Website updates</a></section>
+<script>{
+const T=[['mechanical engineering jobs seattle',72.6],['3d printing near me',54.3],['hvac engineer seattle',41.25],['solidworks tutorial',38.9]],$=i=>document.getElementById(i);let done=false;
+$('t').innerHTML=T.map((x,i)=>`<label class="k"><input type="checkbox" id="c${i}" checked><span>${x[0]}</span><b>$${x[1].toFixed(2)}</b></label>`).join('');
+const on=()=>T.filter((_,i)=>$('c'+i).checked);
+function draw(){const s=on().reduce((a,x)=>a+x[1],0);$('out').innerHTML=done?`<b>Saved: ${on().length} to block.</b> I add them in Google Ads.`:`<b>Blocking ${on().length}</b> would have saved $${s.toFixed(2)} this week.`}
+$('t').onchange=()=>{done=false;draw()};$('ok').onclick=()=>{done=true;draw()};draw();
+}</script>
+</body></html>
